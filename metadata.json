@@ -1,6 +1,1 @@
-{
-  "name": "Galaxy from Real Orbital Physics",
-  "description": "An interactive 3D WebGL barred spiral galaxy of 320,000 stars driven by real gravitational potentials, differential rotation, and explorable Keplerian planetary systems.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
+{"name":"Galaxy from Real Orbital Physics","description":"An interactive 3D WebGL barred spiral galaxy of 320,000 stars driven by real gravitational potentials, differential rotation, and explorable Keplerian planetary systems.","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
